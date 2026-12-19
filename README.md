@@ -1,2 +1,2 @@
 # hello_world
-我在GitHub上的第一个仓库
+大家好，我是一个GitHubd的初学者
